@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="100dp"
+    android:layout_margin="8dp"
+    android:background="@drawable/bg_card">
+
+    <!-- Changed margin to 8dp so it fills more of the card -->
+    <com.catchingrush.ObjectPreviewView
+        android:id="@+id/viewObject"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="8dp" />
+</FrameLayout>

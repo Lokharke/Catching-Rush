@@ -1,0 +1,113 @@
+<resources>
+    <string name="app_name">popo</string>
+    <string name="back">Back</string>
+    <string name="settings">Settings</string>
+    <string name="rod_type">Rod Type</string>
+    <!-- Game-over stats. %1$d = catches this run, %2$d = best level reached. -->
+    <string name="total_catches_fmt">%1$d catches</string>
+    <string name="best_level_fmt">Best level %1$d</string>
+
+    <!-- Also referenced by the new activity_game.xml and SettingsActivity -->
+    <string name="home">Home</string>
+    <string name="restart">Restart</string>
+    <string name="game_over">Game Over</string>
+    <string name="level_fmt">Level %1$d</string>
+
+    <string name="tap_to_continue">Tap to continue</string>
+
+    <!-- Rule card: ANY -->
+    <string name="rule_any_title">Tap the falling rods</string>
+    <string name="rule_any_body">Tap any rod before it reaches the counter.</string>
+
+    <!-- Rule card: SINGLE -->
+    <string name="rule_single_title">Match the color</string>
+    <string name="rule_single_body">Tap only rods of the highlighted color. Others are safe to ignore, but tapping one costs a life.</string>
+
+    <!-- Rule card: SWAP -->
+    <string name="rule_swap_title">The target changes</string>
+    <string name="rule_swap_body">The color you must tap swaps every few seconds. Watch the banner above the rack.</string>
+
+    <!-- Rule card: DUAL -->
+    <string name="rule_dual_title">Two colors now</string>
+    <string name="rule_dual_body">Either highlighted color counts. Everything else is a decoy.</string>
+
+    <!-- Main menu -->
+    <string name="menu_title_line1">CATCHING</string>
+    <string name="menu_title_line2">RUSH</string>
+    <string name="menu_play">Play</string>
+    <string name="menu_continue">Continue</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_best_label">BEST</string>
+    <string name="menu_caught_label">CAUGHT</string>
+    <string name="menu_best_value_fmt">%1$d</string>
+    <string name="menu_caught_value_fmt">%1$d</string>
+    <!-- Rule card: INVERTED -->
+    <string name="rule_inverted_title">Inverted!</string>
+    <string name="rule_inverted_body">Tap everything EXCEPT the highlighted color.</string>
+
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_rod_type">ROD TYPE</string>
+    <string name="settings_section_sound">SOUND</string>
+    <string name="settings_done">Done</string>
+    <string name="settings_sound_toggle">Sound effects</string>
+    <string name="settings_sound_on">ON</string>
+    <string name="settings_sound_off">OFF</string>
+    <string name="shape_rod">Rod</string>
+    <string name="shape_bamboo">Bamboo</string>
+    <string name="shape_wood">Wood</string>
+    <string name="shape_bottle">Bottle</string>
+    <string name="shape_pencil">Pencil</string>
+    <string name="shape_candle">Candle</string>
+    <string name="shape_fish">Fish</string>
+    <string name="shape_flower">Flower</string>
+    <string name="shape_butterfly">Butterfly</string>
+    <string name="section_mode">MODE</string>
+    <string name="section_rod_type">ROD TYPE</string>
+    <string name="mode_simple">Simple</string>
+    <string name="mode_color">Color Match</string>
+    <string name="mode_reverse">Reverse</string>
+    <string name="mode_sequence">Sequence</string>
+    <string name="mode_monkey">Monkey</string>
+
+    <string name="section_world">WORLD</string>
+    <string name="section_rule">RULE</string>
+    <string name="section_object">OBJECT</string>
+
+    <string name="world_rod">Rods</string>
+    <string name="world_monkey">Monkey</string>
+    <string name="world_mixed">Mixed</string>
+    <string name="world_chef">Chef</string>
+
+    <string name="rule_simple">Simple</string>
+    <string name="rule_color">Color</string>
+    <string name="rule_reverse">Reverse</string>
+    <string name="rule_sequence">Sequence</string>
+
+    <string name="world_rod_desc">Classic. Wood, bamboo, bottles.</string>
+    <string name="world_monkey_desc">Fruit falls. The monkey catches.</string>
+    <string name="world_mixed_desc">Mixed falls. The monkey catches.</string>
+    <string name="world_chef_desc">Catch the ingredients. Feed the chef.</string>
+
+    <string name="rule_simple_desc">Catch anything that falls.</string>
+    <string name="rule_color_desc">Catch only the shown color.</string>
+    <string name="rule_reverse_desc">Catch everything except the shown color.</string>
+    <string name="rule_sequence_desc">Catch in the shown order.</string>
+
+
+    <string name="shape_apple">Apple</string>
+    <string name="shape_orange">Orange</string>
+    <string name="shape_strawberry">Strawberry</string>
+    <string name="shape_watermelon">Watermelon</string>
+    <string name="shape_grapes">Grapes</string>
+    <string name="shape_pineapple">Pineapple</string>
+    <string name="shape_banaba">Banana</string>
+    <string name="shape_mango">Mango</string>
+
+    <string name="shape_sushi">Sushi</string>
+    <string name="shape_carrot">Carrot</string>
+    <string name="shape_corn">Corn</string>
+    <string name="shape_bread">Bread</string>
+    <string name="shape_capsicum">Capsicum</string>
+    <string name="shape_cupcake">Cupcake</string>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Rod base colors -->
+    <color name="primary">#F2C230</color>
+    <color name="secondary">#3A8DDE</color>
+    <color name="tertiary">#4CB963</color>
+    <color name="quaternary">#E05252</color>
+
+    <!-- Rod highlights -->
+    <color name="primary_light">#FADD7A</color>
+    <color name="secondary_light">#7DB8EE</color>
+    <color name="tertiary_light">#86D597</color>
+    <color name="quaternary_light">#F08C8C</color>
+
+    <!-- Rod shadows -->
+    <color name="primary_dark">#8A6C12</color>
+    <color name="secondary_dark">#1E4E7C</color>
+    <color name="tertiary_dark">#276B36</color>
+    <color name="quaternary_dark">#8B2626</color>
+
+    <!-- Neutrals -->
+    <color name="neutral">#5A4634</color>
+    <color name="neutral_light">#F5E9D5</color>
+    <color name="neutral_dark">#1A1024</color>
+
+    <!-- Wood / plaque -->
+    <color name="wood_dark">#4A2F1A</color>
+    <color name="wood_mid">#6E4A26</color>
+    <color name="wood_light">#8A5A2B</color>
+    <color name="wood_highlight">#A9764B</color>
+    <color name="wood_shadow">#2A1B10</color>
+
+    <color name="plaque_text">#F5E9D5</color>
+    <color name="plaque_text_dim">#C9B99B</color>
+    <color name="sign_cream">#F2E6CE</color>
+
+    <!-- Cards -->
+    <color name="card_bg">#2A1E30</color>
+    <color name="card_bg_selected">#3D2A3D</color>
+    <color name="card_border">#4A3A44</color>
+    <color name="card_border_selected">#F2C230</color>
+    <color name="section_label">#C9B99B</color>
+
+ >
+</resources>

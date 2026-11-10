@@ -1,0 +1,42 @@
+<!--
+  ~ Copyright (C) 2026 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="512dp"
+    android:height="512dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path
+        android:pathData="M177.23,0h157.54v380.72h-157.54z"
+        android:fillColor="#FF5023" />
+    <path
+        android:pathData="M177.23,0v380.72h52.51c0,0 0,-263.07 0,-380.72H177.23z"
+        android:fillColor="#A2001D" />
+    <path
+        android:pathData="M282.26,0v380.72h52.51c0,0 0,-263.07 0,-380.72H282.26z"
+        android:fillColor="#D80027" />
+    <path
+        android:pathData="M229.74,0v380.72H256c0,0 0,-263.07 0,-380.72H229.74z"
+        android:fillColor="#D80027" />
+    <path
+        android:pathData="M308.51,362.99c-10.98,0 -20.63,7.05 -26.26,17.72c-5.63,-10.68 -15.28,-17.72 -26.26,-17.72c-10.98,0 -20.63,7.05 -26.26,17.72c-5.63,-10.68 -15.28,-17.72 -26.26,-17.72c-10.98,0 -20.63,7.05 -26.26,17.72L256,512l78.77,-131.28C329.14,370.04 319.49,362.99 308.51,362.99z"
+        android:fillColor="#FFD6A0" />
+    <path
+        android:pathData="M256,362.99c-10.98,0 -20.63,7.05 -26.26,17.72c-5.63,-10.68 -15.28,-17.72 -26.26,-17.72c-10.98,0 -20.63,7.05 -26.26,17.72L256,512C256,512 256,398.77 256,362.99z"
+        android:fillColor="#FFC170" />
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M224.45,459.49l31.55,52.51l31.55,-52.51z" />
+</vector>

@@ -1,0 +1,49 @@
+<!--
+  ~ Copyright (C) 2026 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="150"
+    android:viewportHeight="150">
+    <path
+        android:pathData="M75,52.72c2.63,-10.87 3.5,-36.5 -6.62,-45.13"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:strokeColor="#000000"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M78.52,31.14C73.4,15 105.94,-1.81 124.3,10.6 111.43,21.14 105.63,45.2 78.52,31.14Z"
+        android:strokeWidth="4"
+        android:fillColor="#49af20"
+        android:strokeColor="#000000" />
+    <path
+        android:pathData="M75,51.94c7.59,0 10.76,-10.59 25.31,-10.59S131,52.29 131,76.65s-21.2,67.06 -31.8,67.06 -17.29,-5.65 -24.2,-5.65 -13.6,5.65 -24.2,5.65S19,101 19,76.65 35.14,41.35 49.69,41.35 67.41,51.94 75,51.94Z"
+        android:fillColor="#d83419" />
+    <path
+        android:pathData="M75,51.94c7.59,0 10.76,-10.59 25.31,-10.59S131,52.29 131,76.65s-21.2,67.06 -31.8,67.06 -17.29,-5.65 -24.2,-5.65 -13.6,5.65 -24.2,5.65S19,101 19,76.65 35.14,41.35 49.69,41.35 67.41,51.94 75,51.94Z"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:strokeColor="#000000"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M36.67,57c9.11,-9.62 18.27,-6.82 20.75,-2.13s-4.37,11.84 -9.21,16.4 -10.59,12.32 -15.63,12S25.81,68.48 36.67,57Z"
+        android:fillColor="#ffffff" />
+    <path
+        android:pathData="M36.67,57c9.11,-9.62 18.27,-6.82 20.75,-2.13s-4.37,11.84 -9.21,16.4 -10.59,12.32 -15.63,12S25.81,68.48 36.67,57Z"
+        android:fillColor="#ffffff" />
+</vector>

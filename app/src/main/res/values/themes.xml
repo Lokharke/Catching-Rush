@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.CatchingRush" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- ==== Window / background ==== -->
+        <item name="android:statusBarColor">@color/neutral_dark</item>
+        <item name="android:windowLightStatusBar">false</item> <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/neutral_dark</item>
+
+        <!-- ==== Font: applied app-wide ==== -->
+        <item name="android:fontFamily">@font/fredoka_semi_bold</item>
+        <item name="fontFamily">@font/fredoka_semi_bold</item>
+
+        <!-- ==== Text colors, applied as defaults ==== -->
+        <item name="android:textColorPrimary">@color/plaque_text</item>
+        <item name="android:textColorSecondary">@color/plaque_text_dim</item>
+        <item name="android:textColorHint">@color/plaque_text_dim</item>
+
+        <!-- ==== Material 3 color slots (used by Material widgets) ==== -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/neutral_dark</item>
+        <item name="colorPrimaryContainer">@color/wood_light</item>
+        <item name="colorOnPrimaryContainer">@color/plaque_text</item>
+
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/neutral_dark</item>
+
+        <item name="colorTertiary">@color/tertiary</item>
+        <item name="colorOnTertiary">@color/neutral_dark</item>
+
+        <item name="colorError">@color/quaternary</item>
+        <item name="colorOnError">@color/neutral_light</item>
+
+        <item name="android:colorBackground">@color/neutral_dark</item>
+        <item name="colorOnBackground">@color/plaque_text</item>
+
+        <item name="colorSurface">@color/card_bg</item>
+        <item name="colorOnSurface">@color/plaque_text</item>
+        <item name="colorSurfaceVariant">@color/wood_mid</item>
+        <item name="colorOnSurfaceVariant">@color/plaque_text_dim</item>
+
+        <item name="colorOutline">@color/wood_highlight</item>
+        <item name="colorOutlineVariant">@color/card_border</item>
+
+        <!-- ==== Material 3 system tokens ==== -->
+        <item name="colorSurfaceContainerLowest">@color/neutral_dark</item>
+        <item name="colorSurfaceContainerLow">@color/card_bg</item>
+        <item name="colorSurfaceContainer">@color/card_bg</item>
+        <item name="colorSurfaceContainerHigh">@color/card_bg_selected</item>
+        <item name="colorSurfaceContainerHighest">@color/card_bg_selected</item>
+
+        <!-- ==== Ripple color ==== -->
+        <item name="colorControlHighlight">#33F2C230</item>
+
+        <!-- ==== Status bar / nav bar handled by insets, not theme ==== -->
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+
+    <style name="Theme.CatchingRush.Game" parent="Theme.CatchingRush">
+        <item name="android:windowBackground">@color/neutral_dark</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+
+    <style name="Theme.CatchingRush.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/CatchingRush.BottomSheet.Modal</item>
+        <item name="android:fontFamily">@font/fredoka_semi_bold</item>
+    </style>
+
+    <style name="CatchingRush.BottomSheet.Modal" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/card_bg</item>
+        <item name="android:fontFamily">@font/fredoka_semi_bold</item>
+    </style>
+</resources>

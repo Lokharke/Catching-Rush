@@ -1,0 +1,57 @@
+<!--
+  ~ Copyright (C) 2026 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+    <path
+        android:pathData="M510.8,539.5m-472.2,0a472.2,472.2 0,1 0,944.4 0,472.2 472.2,0 1,0 -944.4,0Z"
+        android:fillColor="#FF7100" />
+    <path
+        android:pathData="M508.8,219.2c-20.7,-44.6 19.5,-107.2 89.7,-139.7 70.2,-32.5 143.9,-22.7 164.6,21.9L508.8,219.2z"
+        android:fillColor="#30C03F" />
+    <path
+        android:pathData="M508.8,219.2c20.7,44.6 94.4,54.4 164.6,21.9 70.2,-32.5 110.4,-95.1 89.7,-139.7L508.8,219.2z"
+        android:fillColor="#97CF43" />
+    <path
+        android:pathData="M370.3,220.5m-23.7,0a23.7,23.7 0,1 0,47.3 0,23.7 23.7,0 1,0 -47.3,0Z"
+        android:fillColor="#FFA05F" />
+    <path
+        android:pathData="M254.2,313.7m-23.7,0a23.7,23.7 0,1 0,47.3 0,23.7 23.7,0 1,0 -47.3,0Z"
+        android:fillColor="#FFA05F" />
+    <path
+        android:pathData="M743.4,281.1m-23.7,0a23.7,23.7 0,1 0,47.3 0,23.7 23.7,0 1,0 -47.3,0Z"
+        android:fillColor="#FFA05F" />
+    <path
+        android:pathData="M859.5,388.2m-23.7,0a23.7,23.7 0,1 0,47.3 0,23.7 23.7,0 1,0 -47.3,0Z"
+        android:fillColor="#FFA05F" />
+    <path
+        android:pathData="M767.1,434.8m-23.7,0a23.7,23.7 0,1 0,47.3 0,23.7 23.7,0 1,0 -47.3,0Z"
+        android:fillColor="#FFA05F" />
+    <path
+        android:pathData="M631.6,346.7m-23.7,0a23.7,23.7 0,1 0,47.3 0,23.7 23.7,0 1,0 -47.3,0Z"
+        android:fillColor="#FFA05F" />
+    <path
+        android:pathData="M878.2,565.3m-23.7,0a23.7,23.7 0,1 0,47.3 0,23.7 23.7,0 1,0 -47.3,0Z"
+        android:fillColor="#FFA05F" />
+    <path
+        android:pathData="M504,224.4s-27.5,-173.2 -8.2,-192.5 33.9,-12.2 41.2,-5.5c15.1,13.7 -16.5,159.5 -16.5,178.7 0,19.2 -8.2,38.5 -16.5,19.2z"
+        android:fillColor="#5A4530" />
+    <path
+        android:pathData="M460.4,221.7s33.2,-5.2 54.2,0c21,5.2 22.7,7 26.2,12.2 3.5,5.2 -24.5,3.5 -24.5,3.5s-19.2,-5.2 -31.4,-5.2H463.9s-14,-5.2 -3.5,-10.5z"
+        android:fillColor="#5A4530" />
+</vector>

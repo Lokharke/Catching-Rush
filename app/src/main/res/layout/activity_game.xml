@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/neutral_dark">
+
+    <!-- The game surface fills the whole screen; everything else floats on top. -->
+    <com.catchingrush.GameView
+        android:id="@+id/gameView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Top HUD: level (left), score (center), lives (right). -->
+
+
+
+        <TextView
+            android:id="@+id/tvScore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/wood_highlight"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:paddingEnd="16dp"
+            android:paddingStart="16dp"
+            tools:text="0"
+            android:layout_gravity="right|top"
+            xmlns:tools="http://schemas.android.com/tools" />
+
+
+
+
+
+    <!-- Game-over overlay, hidden by default. -->
+    <LinearLayout
+        android:id="@+id/gameOverOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="#CC000000"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/game_over"
+            android:textColor="@color/plaque_text"
+            android:textSize="34sp"
+            android:fontFamily="@font/fredoka_semi_bold"
+            android:letterSpacing="0.06"
+            android:paddingBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tvGameOverStats"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/plaque_text_dim"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:paddingBottom="24dp"
+            tools:text="0  •  Lv 1" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRestart"
+            android:layout_width="220dp"
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_wood_plaque_play"
+            android:text="@string/restart"
+            android:textColor="@color/plaque_text"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.08"
+            android:stateListAnimator="@null" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnContinue"
+            android:layout_width="220dp"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_wood_plaque"
+            android:text="@string/tap_to_continue"
+            android:textColor="@color/plaque_text"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.08"
+            android:stateListAnimator="@null" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnGoHome"
+            android:layout_width="220dp"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_wood_plaque"
+            android:text="@string/home"
+            android:textColor="@color/plaque_text"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.08"
+            android:stateListAnimator="@null" />
+    </LinearLayout>
+
+    <!-- Rule card: shown briefly when the target rule changes. -->
+    <FrameLayout
+        android:id="@+id/ruleCard"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#B3000000"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:background="@drawable/bg_rule_card"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/ruleCardTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/neutral_light"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textAlignment="center"
+                tools:text="Match the color"
+                xmlns:tools="http://schemas.android.com/tools" />
+
+            <TextView
+                android:id="@+id/ruleCardBody"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textColor="@color/neutral_light"
+                android:textSize="15sp"
+                android:alpha="0.85"
+                android:gravity="center"
+                tools:text="Tap only rods of the highlighted color. Others cost a life if tapped, but you can let them fall."
+                xmlns:tools="http://schemas.android.com/tools" />
+
+            <!-- Optional swatch row — filled in from code when the mode has target colors. -->
+            <LinearLayout
+                android:id="@+id/ruleCardSwatches"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="horizontal"
+                android:gravity="center" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Tap to continue"
+                android:textColor="@color/neutral_light"
+                android:textSize="13sp"
+                android:alpha="0.6" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/ad_container_game"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_marginBottom="24dp" />
+</FrameLayout>

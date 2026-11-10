@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Highlight lip -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#E8D6AE"
+                android:endColor="#A88E60"
+                android:startY="0"
+                android:endY="20" />
+        </shape>
+    </item>
+    <!-- Face -->
+    <item android:top="20dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#7A5636"
+                android:endColor="#241708" />
+        </shape>
+    </item>
+</layer-list>

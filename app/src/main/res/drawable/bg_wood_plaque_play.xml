@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android"
+    :android="http://schemas.android.com/apk/res/android">
+
+    <!-- Shadow -->
+    <item android:top="5dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="16dp" />
+            <solid android:color="@color/wood_shadow" />
+        </shape>
+    </item>
+
+    <!-- Body -->
+    <item android:bottom="5dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="16dp" />
+            <gradient
+                android:angle="270"
+                android:startColor="@color/wood_highlight"
+                android:centerColor="@color/wood_light"
+                android:endColor="@color/wood_mid" />
+            <stroke
+                android:width="2dp"
+                android:color="@color/primary" />
+        </shape>
+    </item>
+
+</layer-list>
